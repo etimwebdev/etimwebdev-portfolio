@@ -101,6 +101,16 @@
       liveUrl: 'https://mcvetstores.vercel.app',
       featured: true
     },
+    {
+      id: 11,
+      title: 'McVet Stores App',
+      description: 'Mobile Store App & Dispatch Rider App for McVet Ecommerce web store',
+      image: '/images/projects/mcvet_app_screen.jpg',
+      category: 'mobile',
+      technologies: ['React Native', 'Expo', 'MongoDB', 'Node'],
+      liveUrl: 'https://mcvetstores.vercel.app',
+      featured: true
+    },
   ]
 
 export default allProjects
