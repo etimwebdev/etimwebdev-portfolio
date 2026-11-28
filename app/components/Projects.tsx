@@ -91,6 +91,16 @@
       liveUrl: 'http://kinetisolar.santansecure.com',
       featured: true
     },
+    {
+      id: 10,
+      title: 'McVet Stores',
+      description: 'Enterprise Ecommerce web store, selling multiple products online',
+      image: '/images/projects/mcvet_screen.jpg',
+      category: 'web',
+      technologies: ['NextJS', 'MongoDB', 'Node', 'REST API'],
+      liveUrl: 'https://mcvetstores.vercel.app',
+      featured: true
+    },
   ]
 
 export default allProjects
